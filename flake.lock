@@ -21,11 +21,11 @@
     "emacs": {
       "flake": false,
       "locked": {
-        "lastModified": 1796937298,
-        "narHash": "sha256-8eiHyWWHleuz3oxNAmD+aoNgFQrrs6nRMiMVFOdWv2M=",
+        "lastModified": 1797076598,
+        "narHash": "sha256-3wSEwdbSlsNmYKBnfvcjJxT3AhShhZPl1VnHfmiHeJ8=",
         "owner": "emacs-mirror",
         "repo": "emacs",
-        "rev": "ded982d4836cac3f5094511281d9972c1f8b61b5",
+        "rev": "6d24c7934a513596b82b43123d91ce94c31c6696",
         "type": "github"
       },
       "original": {
