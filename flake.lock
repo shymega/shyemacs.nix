@@ -173,11 +173,11 @@
     "melpa": {
       "flake": false,
       "locked": {
-        "lastModified": 1796586526,
-        "narHash": "sha256-NcL7BiAAEA5uK/MEzDsRs52CX2osUm8BLZflumz//7w=",
+        "lastModified": 1797084601,
+        "narHash": "sha256-nYgzSa5YCzA1moSIXmRTMqiG3oYov8QMPknwzSYkh8g=",
         "owner": "melpa",
         "repo": "melpa",
-        "rev": "cf771ec0567b064b98838a1c4995cc23344dd8eb",
+        "rev": "98ee582f19bf26552a74d172652977125eceb398",
         "type": "github"
       },
       "original": {
