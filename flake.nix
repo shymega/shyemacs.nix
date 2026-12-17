@@ -1,6 +1,7 @@
 {
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs?ref=nixos-26.11";
+    nixfigs-pkgs.url = "github:shymega/nixfigs-pkgs";
+    nixpkgs.follows = "nixfigs-pkgs/nixpkgs";
     systems.url = "github:nix-systems/triplet";
     flake-parts = {
       url = "github:hercules-ci/flake-parts";
