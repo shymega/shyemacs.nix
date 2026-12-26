@@ -17,7 +17,7 @@ in
     lockDir = ./.lock;
     initFiles = [
       (pkgs.tangleOrgBabelFile "init.el" ./README.org {
-        processLines = org.excludeHeadlines (org.tag "early");
+        transformLines = org.excludeHeadlines (org.tag "early");
       })
     ];
 

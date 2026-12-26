@@ -74,7 +74,7 @@
           emacsEarlyInit = let
             org = inputs.org-babel.lib;
           in (pkgs.tangleOrgBabelFile "early-init.el" ./conf/emacs/README.org {
-            processLines = org.selectHeadlines (org.tag "early");
+            transformLines = org.selectHeadlines (org.tag "early");
           });
           config.extraSpecialArgs = {inherit emacsEnv emacsEarlyInit;};
         };
